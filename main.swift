@@ -25,7 +25,7 @@ let MTDeviceStart = unsafeBitCast(dlsym(mt, "MTDeviceStart"), to: (@convention(c
 
 let browsers: Set<String> = ["dev.serafim.fast", "com.google.Chrome", "com.apple.Safari", "company.thebrowser.Browser", "org.mozilla.firefox"]
 let threshold: Float = 0.10   // доля тачпада для шага свайпа
-let closeThreshold: Float = 0.16  // вниз (закрыть) — длиннее, чтобы не срабатывало случайно
+let closeThreshold: Float = 0.13  // вниз (закрыть) — длиннее, чтобы не срабатывало случайно
 let landWindow = 0.15         // три пальца должны лечь почти разом (не третий посреди прокрутки двумя)
 let tapTime = 0.25            // касание короче этого — клик
 let tapMove: Float = 0.03     // и сдвиг меньше этого
